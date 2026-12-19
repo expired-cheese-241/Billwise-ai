@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "is_synthetic_sample": true,
+    "disclaimer": "SYNTHETIC DEMO DATA ONLY. These tariff schedules are fictional examples created for testing and hackathon demonstration. They do not represent real or official utility tariffs."
+  },
+  "electricity": {
+    "Demo Metro Power": {
+      "category": "Domestic / Residential",
+      "currency": "USD",
+      "unit": "kWh",
+      "fixed_charge_per_month": 12.00,
+      "tax_rate_percent": 8.0,
+      "slabs": [
+        { "min_units": 0, "max_units": 100, "rate_per_unit": 0.12 },
+        { "min_units": 101, "max_units": 300, "rate_per_unit": 0.18 },
+        { "min_units": 301, "max_units": 500, "rate_per_unit": 0.25 },
+        { "min_units": 501, "max_units": null, "rate_per_unit": 0.32 }
+      ]
+    },
+    "Sample State Electricity Board": {
+      "category": "Domestic LT-1",
+      "currency": "INR",
+      "unit": "kWh",
+      "fixed_charge_per_month": 150.00,
+      "tax_rate_percent": 5.0,
+      "slabs": [
+        { "min_units": 0, "max_units": 100, "rate_per_unit": 4.50 },
+        { "min_units": 101, "max_units": 200, "rate_per_unit": 6.00 },
+        { "min_units": 201, "max_units": 400, "rate_per_unit": 7.50 },
+        { "min_units": 401, "max_units": null, "rate_per_unit": 9.00 }
+      ]
+    }
+  },
+  "water": {
+    "Demo Municipal Water": {
+      "category": "Residential",
+      "currency": "USD",
+      "unit": "m3",
+      "fixed_charge_per_month": 15.00,
+      "tax_rate_percent": 4.0,
+      "slabs": [
+        { "min_units": 0, "max_units": 15, "rate_per_unit": 1.80 },
+        { "min_units": 16, "max_units": 30, "rate_per_unit": 2.60 },
+        { "min_units": 31, "max_units": null, "rate_per_unit": 3.80 }
+      ]
+    }
+  }
+}
