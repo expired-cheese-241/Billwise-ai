@@ -1,0 +1,12 @@
+[theme]
+primaryColor = "#667044"
+backgroundColor = "#F8F7F0"
+secondaryBackgroundColor = "#EAE9DA"
+textColor = "#353A2B"
+font = "Bell MT"
+
+[server]
+maxUploadSize = 15
+
+[client]
+toolbarMode = "minimal"

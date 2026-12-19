@@ -1,0 +1,140 @@
+{
+  "metadata": {
+    "jurisdiction": "Telangana, India",
+    "regulator": "TGERC (Telangana Electricity Regulatory Commission)",
+    "verification_date": "2026-12-19",
+    "notes": "Verified public consumer grievance channels and TGERC LT-I Domestic telescopic/non-telescopic slab structure. No private government endpoints are called."
+  },
+  "providers": {
+    "TGSPDCL": {
+      "full_name": "Southern Power Distribution Company of Telangana Limited (TGSPDCL)",
+      "aliases": ["TGSPDCL", "TSSPDCL", "Telangana Southern Power", "Southern Power Telangana"],
+      "region": "Southern Telangana (Hyderabad, Rangareddy, Medchal-Malkajgiri, Sangareddy, Vikarabad, Mahabubnagar, Nalgonda, Suryapet, Siddipet, etc.)",
+      "default_city": "Hyderabad",
+      "default_coords": { "lat": 17.3850, "lon": 78.4867 },
+      "currency": "INR",
+      "unit": "kWh",
+      "official_portal": "https://tgsouthernpower.org",
+      "contacts": [
+        {
+          "electricity_provider": "TGSPDCL",
+          "region": "Southern Telangana (All Circles)",
+          "complaint_category": "24x7 Billing & Supply Helpline",
+          "authority_name": "TGSPDCL Toll-Free Customer Care",
+          "contact_information": "Toll-Free: 1912 | Email: customerservice@tgsouthernpower.org",
+          "official_source_url": "https://tgsouthernpower.org",
+          "verification_date": "2026-12-19"
+        },
+        {
+          "electricity_provider": "TGSPDCL",
+          "region": "Southern Telangana (Online)",
+          "complaint_category": "Meter Reading & High-Bill Dispute Registration",
+          "authority_name": "TGSPDCL Online Integrated Customer Service Centre (CSC)",
+          "contact_information": "Online Portal Registration (Service Number required)",
+          "official_source_url": "https://webportal.tgsouthernpower.org/onlinecsc/",
+          "verification_date": "2026-12-19"
+        },
+        {
+          "electricity_provider": "TGSPDCL",
+          "region": "Greater Hyderabad & Southern Circles",
+          "complaint_category": "Formal Grievance Escalation (Unresolved Billing Disputes)",
+          "authority_name": "Consumer Grievances Redressal Forum (CGRF) — TGSPDCL",
+          "contact_information": "H. No. 8-3-167, GTS Colony, Vengal Rao Nagar, Erragadda, Hyderabad - 500045 | Email: cpcgrf@tgsouthernpower.org, chairpersoncgrf@tgsouthernpower.org",
+          "official_source_url": "https://webportal.tgsouthernpower.org/CGRF/",
+          "verification_date": "2026-12-19",
+          "lat": 17.4483,
+          "lon": 78.4384
+        }
+      ],
+      "complaint_procedure": [
+        "1. Verify your printed current reading against your physical electricity meter display and note the Service Number (USC No.).",
+        "2. Register a 'Billing / Meter Reading Dispute' at your local Integrated Customer Service Centre (ICSC) or online at webportal.tgsouthernpower.org/onlinecsc/ (or call 1912).",
+        "3. Request an AE/ADE meter check or check-meter test if you suspect meter fast-running (do not withhold undisputed baseline charges where advised).",
+        "4. Keep the Complaint Registration Ticket Number. If unresolved within the stipulated charter period, escalate to the TGSPDCL CGRF at Erragadda (webportal.tgsouthernpower.org/CGRF/)."
+      ]
+    },
+    "TGNPDCL": {
+      "full_name": "Northern Power Distribution Company of Telangana Limited (TGNPDCL)",
+      "aliases": ["TGNPDCL", "TSNPDCL", "Telangana Northern Power", "Northern Power Telangana"],
+      "region": "Northern Telangana (Warangal, Hanumakonda, Karimnagar, Nizamabad, Khammam, Adilabad, Ramagundam, Mancherial, Kamareddy, Bhadradri Kothagudem, etc.)",
+      "default_city": "Warangal",
+      "default_coords": { "lat": 17.9689, "lon": 79.5941 },
+      "currency": "INR",
+      "unit": "kWh",
+      "official_portal": "https://tgnpdcl.com",
+      "contacts": [
+        {
+          "electricity_provider": "TGNPDCL",
+          "region": "Northern Telangana (All Circles)",
+          "complaint_category": "24x7 Billing & Supply Helpline",
+          "authority_name": "TGNPDCL Toll-Free Customer Care",
+          "contact_information": "Toll-Free: 1912 / 1800-425-0028",
+          "official_source_url": "https://tgnpdcl.com",
+          "verification_date": "2026-12-19"
+        },
+        {
+          "electricity_provider": "TGNPDCL",
+          "region": "Northern Telangana (Online)",
+          "complaint_category": "Billing & Meter Reading Grievance Registration",
+          "authority_name": "TGNPDCL Consumer Grievance Portal",
+          "contact_information": "Online Consumer Services Section (USC / Service No. required)",
+          "official_source_url": "https://tgnpdcl.com",
+          "verification_date": "2026-12-19"
+        },
+        {
+          "electricity_provider": "TGNPDCL",
+          "region": "Warangal, Hanumakonda, Karimnagar, Khammam & Northern Circles",
+          "complaint_category": "Formal Grievance Escalation (Unresolved Billing Disputes)",
+          "authority_name": "Consumer Grievances Redressal Forum (CGRF) — TGNPDCL Warangal",
+          "contact_information": "H.No. 2-5-31/2, Corporate Office, Vidyut Bhavan, Nakkalagutta, Hanamkonda, Warangal - 506001 | Landline: 0870-2461551",
+          "official_source_url": "https://tgnpdcl.com",
+          "verification_date": "2026-12-19",
+          "lat": 18.0062,
+          "lon": 79.5580
+        }
+      ],
+      "complaint_procedure": [
+        "1. Record your USC Number, billed reading, and take a date-stamped photograph of the meter kWh register.",
+        "2. Submit a billing complaint via 1912 / 1800-425-0028, tgnpdcl.com consumer services, or your section ERO / Customer Service Centre.",
+        "3. Obtain a complaint reference number for tracking.",
+        "4. If the ERO/CSC response is unsatisfactory, escalate formally to the TGNPDCL CGRF at Vidyut Bhavan, Nakkalagutta, Hanamkonda."
+      ]
+    }
+  },
+  "lt1_domestic_tariffs": {
+    "category_name": "LT-I Domestic (TGERC Retail Supply Tariff)",
+    "currency": "INR",
+    "unit": "kWh",
+    "fixed_charge_per_kw_up_to_800": 10.0,
+    "fixed_charge_per_kw_above_800": 50.0,
+    "brackets": [
+      {
+        "sub_category": "LT-I(A) (Monthly consumption up to 100 kWh)",
+        "max_total_units": 100,
+        "slabs": [
+          { "min_units": 0, "max_units": 50, "rate_per_unit": 1.95 },
+          { "min_units": 51, "max_units": 100, "rate_per_unit": 3.10 }
+        ]
+      },
+      {
+        "sub_category": "LT-I(B)(i) (Monthly consumption 101 to 200 kWh)",
+        "max_total_units": 200,
+        "slabs": [
+          { "min_units": 0, "max_units": 100, "rate_per_unit": 3.40 },
+          { "min_units": 101, "max_units": 200, "rate_per_unit": 4.80 }
+        ]
+      },
+      {
+        "sub_category": "LT-I(B)(ii) (Monthly consumption above 200 kWh)",
+        "max_total_units": null,
+        "slabs": [
+          { "min_units": 0, "max_units": 200, "rate_per_unit": 5.10 },
+          { "min_units": 201, "max_units": 300, "rate_per_unit": 7.70 },
+          { "min_units": 301, "max_units": 400, "rate_per_unit": 9.00 },
+          { "min_units": 401, "max_units": 800, "rate_per_unit": 9.50 },
+          { "min_units": 801, "max_units": null, "rate_per_unit": 10.00 }
+        ]
+      }
+    ]
+  }
+}
